@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "Standing With Chef Jie Cai Liang — and Why I Question the Presiding Justice"
+title: "Standing With Chef Jacky Liang — and Why I Question the Presiding Justice"
 date: 2026-12-10 19:45:00 +0800
 lang: en
-description: "Jie Cai Liang, a 42-year-old Chinese immigrant chef, was beaten to death in a Brooklyn subway attack. I support his family and explain why the presiding justice's remarks and record warrant independent review — not a prejudgment."
+description: "Jacky Liang (Jie Cai Liang, 梁杰财), a 42-year-old Chinese immigrant chef, was beaten to death in a Brooklyn subway attack. I support his family and explain why the presiding justice's remarks and record warrant independent review — not a prejudgment."
 categories: Opinion
-tags: Justice JieCaiLiang Brooklyn Subway Crime VictimRights DueProcess
+tags: Justice JackyLiang JieCaiLiang Brooklyn Subway Crime VictimRights DueProcess
 ---
 
-Jie Cai Liang (梁杰财), a 42-year-old Chinese immigrant chef, was on his way home from a restaurant shift in Brooklyn on November 25, 2026, when he was beaten on a D train and at the Fort Hamilton Parkway station. He died on December 4. Three teenagers have been arrested; two face murder charges, and the 17-year-old defendant is to be tried as an adult. The details are horrifying, and my heart goes out to his family.
+Jacky Liang (Jie Cai Liang, 梁杰财), a 42-year-old Chinese immigrant chef, was on his way home from a restaurant shift in Brooklyn on November 25, 2026, when he was beaten on a D train and at the Fort Hamilton Parkway station. He died on December 4. Three teenagers have been arrested; two face murder charges, and the 17-year-old defendant is to be tried as an adult. The details are horrifying, and my heart goes out to his family.
 
 I write this not to demand a particular verdict. I write to say two things clearly: I stand with the Liang family, and I believe the concerns about the presiding justice, Craig S. Walker, deserve an independent review.
 
@@ -54,6 +54,6 @@ I also support the right of ordinary people — including Chinese immigrants in 
 
 I am not a lawyer, and I do not know the full court record. I am not claiming that Justice Walker broke any rule, and I am not asking anyone to treat a petition as a verdict. My argument is narrower: the words reported in this case, coming at that moment, reasonably raised questions about whether the court conveyed the seriousness the victim's life deserved. Those questions should be answered by a review, not dismissed by a slogan about due process.
 
-Jie Cai Liang was a chef coming home from work. He deserved to get home. His family deserves answers.
+Jacky Liang was a chef coming home from work. He deserved to get home. His family deserves answers.
 
 **Sources:** [New York Post, Dec. 3, 2026](https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown?preferred_app=nypost); [QQ News / 极目新闻, Dec. 9, 2026](https://news.qq.com/rain/a/20261209A04RTP00); [The Paper, Dec. 8, 2026](https://www.thepaper.cn/newsDetail_forward_34654889?commTag=true).
