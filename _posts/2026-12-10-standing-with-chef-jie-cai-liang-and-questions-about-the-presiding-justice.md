@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Standing With Chef Jie Cai Liang — and Why I Question the Presiding Justice"
-date: 2026-12-10 20:00:00 +0800
+date: 2026-12-10 19:45:00 +0800
 lang: en
 description: "Jie Cai Liang, a 42-year-old Chinese immigrant chef, was beaten to death in a Brooklyn subway attack. I support his family and explain why the presiding justice's remarks and record warrant independent review — not a prejudgment."
 categories: Opinion
