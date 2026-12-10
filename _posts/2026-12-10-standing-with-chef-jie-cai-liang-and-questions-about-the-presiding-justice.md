@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Standing With Chef Jacky Liang — and Why I Question the Presiding Justice"
-date: 2026-12-10 19:45:00 +0800
+date: 2026-12-10 11:45:00 +0000
 lang: en
 description: "Jacky Liang (Jie Cai Liang, 梁杰财), a 42-year-old Chinese immigrant chef, was beaten to death in a Brooklyn subway attack. I support his family and explain why the presiding justice's remarks and record warrant independent review — not a prejudgment."
 categories: Opinion
