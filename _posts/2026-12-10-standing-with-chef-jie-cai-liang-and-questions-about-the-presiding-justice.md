@@ -30,7 +30,7 @@ That is a fair point. It is also not the whole point.
 
 The issue is not whether the sentence was technically accurate. The issue is what a victim's family hears when the person presiding over the case sounds more interested in the defendant's self-improvement than in the life that was taken. Liang's family was preparing for the worst. Community members were asking whether the court understood the gravity of the crime. A public figure in a robe does not get to separate the legal correctness of a sentence from the human effect of the tone.
 
-The [petition reported by Chinese media](https://news.qq.com/rain/a/20261209A04RTP00) had passed 120,000 signatures by December 9. It does not ask for a predetermined outcome. It asks for an independent review of the transcript, the remarks, and the justice's prior rulings; for the case to be reassigned if appropriate; and for the family to receive timely updates, language assistance, and victim services. Those are modest requests.
+The [petition reported by Jimu News](https://news.qq.com/rain/a/20261209A04RTP00) had passed 120,000 signatures by December 9. It does not ask for a predetermined outcome. It asks for an independent review of the transcript, the remarks, and the justice's prior rulings; for the case to be reassigned if appropriate; and for the family to receive timely updates, language assistance, and victim services. Those are modest requests.
 
 ## The pattern that worries people
 
@@ -56,4 +56,4 @@ I am not a lawyer, and I do not know the full court record. I am not claiming th
 
 Jacky Liang was a chef coming home from work. He deserved to get home. His family deserves answers.
 
-**Sources:** [New York Post, Dec. 3, 2026](https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown?preferred_app=nypost); [QQ News / 极目新闻, Dec. 9, 2026](https://news.qq.com/rain/a/20261209A04RTP00); [The Paper, Dec. 8, 2026](https://www.thepaper.cn/newsDetail_forward_34654889?commTag=true).
+**Sources:** [New York Post, Dec. 3, 2026](https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown?preferred_app=nypost); [Jimu News, Dec. 9, 2026](https://news.qq.com/rain/a/20261209A04RTP00); [The Paper, Dec. 8, 2026](https://www.thepaper.cn/newsDetail_forward_34654889?commTag=true).
