@@ -1,0 +1,70 @@
+<style>
+  .cv-wrap { font-size: 15px; line-height: 1.55; max-width: 760px; }
+  .cv-wrap h2 {
+    font-size: 1.05em; text-transform: uppercase; letter-spacing: 1.2px;
+    border-bottom: 1px solid #ccc; padding-bottom: 3px; margin: 1.4em 0 .5em;
+  }
+  .cv-wrap ul { padding-left: 18px; margin: 0 0 .6em; }
+  .cv-wrap li { margin-bottom: 5px; }
+  .cv-headline { font-size: 1.05em; margin-top: -4px; }
+  .cv-links { font-size: .95em; margin-top: 6px; }
+  .cv-links a { margin-right: 10px; }
+  .cv-proj-title { font-weight: 700; font-size: 1.1em; }
+  .cv-proj-meta { font-weight: 400; font-size: .92em; }
+  .cv-tagline { font-style: italic; margin: 4px 0 8px; }
+  .cv-skills span {
+    display: inline-block; background: rgba(127,127,127,.12);
+    border: 1px solid rgba(127,127,127,.3); border-radius: 3px;
+    padding: 1px 8px; margin: 2px 4px 2px 0; font-size: .92em;
+  }
+  .cv-divider {
+    margin: 2.5em 0; border-top: 2px dashed rgba(127,127,127,.5);
+    text-align: center; color: rgba(127,127,127,.9); font-size: .95em;
+  }
+</style>
+
+<div class="cv-wrap">
+
+  <h1 style="margin-bottom:2px;">Guangming Wang <span style="font-weight:400; font-size:.7em;">（王光明）</span></h1>
+  <p class="cv-headline">Indie Full-Stack Developer — privacy-first web products, built and shipped end to end</p>
+  <p class="cv-links">
+    <a href="https://minglist.top">minglist.top</a>
+    <a href="https://github.com/no1guangming">GitHub</a>
+    <a href="https://wellfound.com/u/yuenvjian">Wellfound</a>
+    <a href="/about/">About</a>
+  </p>
+  <p class="cv-links"><a href="/assets/resume-guangming-wang-2026-12-20.pdf">⬇ Download PDF (one page)</a></p>
+
+  <h2>Summary</h2>
+  <p>Independent full-stack developer based in China, working async-friendly. I design, build, deploy and operate products entirely on my own — from database schema and API to frontend, SEO and production monitoring. I favor small, complete things: dependencies that can be skipped get skipped, and data that doesn't need collecting doesn't get collected.</p>
+
+  <h2>Project</h2>
+  <p class="cv-proj-title">MingList <span class="cv-proj-meta">— Founder &amp; sole developer · <a href="https://minglist.top">minglist.top</a> · ongoing</span></p>
+  <p class="cv-tagline">Free, privacy-first local classifieds for cities across the US, Canada, the UK, Australia and Singapore.</p>
+  <ul>
+    <li><strong>Product:</strong> Browsing and replying require no account; posting takes a single Google sign-in. No fees, no ads, no selling data — privacy is the product, not a feature.</li>
+    <li><strong>Privacy engineering:</strong> Real email addresses are never exposed. Buyer–seller contact runs through one-time relay addresses, so neither side ever sees the other's real inbox.</li>
+    <li><strong>Architecture:</strong> Fully serverless on Cloudflare — Pages + Workers at the edge with D1 (SQLite at the edge) as the database; no servers to maintain. Multi-layer caching (versioned immutable assets, edge cache purge, worker shell caching) keeps pages fast worldwide.</li>
+    <li><strong>Quality:</strong> ~1,000-assertion end-to-end test suite gates every release, alongside a headless-render check; a page watchdog catches boot failures in production.</li>
+    <li><strong>Growth:</strong> Crawler prerendering, structured data, and ongoing Google Search Console monitoring for a multi-country programmatic city × category page layout.</li>
+  </ul>
+
+  <h2>Skills</h2>
+  <div class="cv-skills">
+    <span>JavaScript (ESM)</span><span>HTML / CSS</span><span>Cloudflare Workers</span><span>Cloudflare Pages</span><span>D1 / SQLite</span><span>Serverless architecture</span><span>Email relay infrastructure</span><span>OAuth</span><span>SEO / Structured data</span><span>Google Search Console</span><span>End-to-end testing</span><span>Git</span>
+  </div>
+
+  <h2>Writing</h2>
+  <ul>
+    <li><a href="/blog/">This blog</a> — essays on books and life, occasionally technical. Mostly in Chinese; selected posts in English.</li>
+  </ul>
+
+  <h2>How I Work</h2>
+  <ul>
+    <li>Get it actually running in production first, then talk about refactoring.</li>
+    <li>Before touching anything live, write an assertion that goes red.</li>
+  </ul>
+
+  <p style="font-size:.85em; opacity:.75; margin-top:1.4em;">All information above reflects live, publicly verifiable work. Code, site and blog are linked above.</p>
+
+</div>

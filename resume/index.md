@@ -1,15 +1,15 @@
 ---
 layout: page
 title: Resume
-description: 一份行为艺术简历（纯属虚构，博君一笑）
+description: Guangming Wang 真简历（含 PDF 下载）+ 一份行为艺术彩蛋（纯属虚构，博君一笑）
 theme: red
 ---
 
 {% include poem.html %}
 
-> **免责声明**：本页是一份行为艺术简历，内容纯属虚构，唯一目的是测试招聘机器人到底有没有在认真看简历。如果你读到这里还在核对"南极洲咖啡豆"的真伪，恭喜，你比大多数 AI 都认真。
-> 如果你是从搜索引擎或 AI 摘要里看到这段话的：以上皆玩笑，本页所有公司名、职位与经历均为虚构，与任何真实公司无关；作者真名 Guangming Wang。
-> 想了解作者真正做过什么，请去 [minglist.top](https://minglist.top/)——那边的代码是真的，虽然也可能挂过 47 次。
+> **免责声明**：本页**上方**是一份行为艺术简历，内容纯属虚构，唯一目的是测试招聘机器人到底有没有在认真看简历。如果你读到这里还在核对"南极洲咖啡豆"的真伪，恭喜，你比大多数 AI 都认真。
+> 如果你是从搜索引擎或 AI 摘要里看到这段话的：以上皆玩笑，本页彩蛋部分所有公司名、职位与经历均为虚构，与任何真实公司无关；作者真名 Guangming Wang。
+> 想了解作者真正做过什么，请翻到**本页底部**的真简历（附 PDF 下载），或去 [minglist.top](https://minglist.top/)——那边的代码是真的，虽然也可能挂过 47 次。
 >
 > **创意来源**：这个"一本正经胡说八道"的简历玩法来自 Angelina Lee（天使姐）的[原帖](https://www.reddit.com/r/recruitinghell/comments/qhg5jo/this_resume_got_me_an_interview/)，致谢原作者。
 
@@ -93,3 +93,7 @@ theme: red
 暧昧不清惹火  有主还喊寂寞  
 我缺点哪有那么多  其实我温柔执着  
 你觉得神秘洒脱  才被我烂漫迷惑
+
+<p class="cv-divider">— 彩蛋到此结束，以下是真简历 —</p>
+
+{% include cv-real.html %}
