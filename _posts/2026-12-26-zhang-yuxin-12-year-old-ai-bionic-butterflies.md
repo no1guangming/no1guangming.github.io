@@ -12,7 +12,7 @@ Most twelve-year-olds are working on homework. Zhang Yuxin is working on bionic 
 
 Not drawings of butterflies. Not a school poster about butterflies. Actual robotic ones — lifelike, AI-driven machines that flap, glide, and behave like the real thing. And she is twelve years old.
 
-I know this because she is my friend on WeChat, which gives me a front-row seat to what she builds and what she says about it. This week she said something worth repeating.
+Full disclosure on the connection: we are WeChat friends — in the plainest sense of the word. We added each other only recently, and I see her posts on Moments. Almost immediately, my feed served me this:
 
 ## The boast
 
@@ -54,8 +54,8 @@ And there is a quieter point in the boast: she said it *in public*, to her own s
 
 ## Watch this space
 
-I have no stake in her success beyond friendship and admiration — I am an indie developer who builds things for a living, and I know exactly how rare it is to see anyone, of any age, pair a public ambition with a working prototype.
+I have no stake in her success beyond admiration — I am an indie developer who builds things for a living, and I know exactly how rare it is to see anyone, of any age, pair a public ambition with a working prototype.
 
-So here is my prediction, for the record: the boast holds. Not because twelve-year-olds are magic, but because the recipe she is already following — build first, boast publicly, then treat the boast as a deadline — is the same one DJI itself ran.
+Am I predicting she will become the DJI of her industry? No. The boast is hers, the deadline is hers, and the work is hers. I am just someone who saw it scroll by on WeChat and thought more people should see it too.
 
 Watch this space. She certainly isn't watching anyone else's.
