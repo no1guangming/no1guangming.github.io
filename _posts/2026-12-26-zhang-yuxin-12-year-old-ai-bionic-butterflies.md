@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Zhang Yuxin, 12: AI Bionic Butterflies and a Boast to Keep"
-date: 2026-12-26 14:00:00 +0800
+date: 2026-12-26 13:00:00 +0800
 lang: en
 description: "Zhang Yuxin is twelve. Her AI-driven bionic butterflies just took second place among nearly 6,000 entrants at the DDC 2026 hackathon in Shanghai, and they already sell to 30+ countries. She recently posted on WeChat Moments: 'We're going to be the DJI of this industry! The boast is made — next step: making it real.'"
 categories: Tech
@@ -46,7 +46,7 @@ Think about the stack involved in a bionic butterfly: mechanics light enough to 
 
 And the receipts are public, because Chinese media picked up the story this week. On December 5, at the DDC 2026 robotics hackathon in Shanghai, she and her teammates beat a field of nearly 6,000 entrants to take second place — demonstrating one-to-ten swarm control with voice commands and centimeter-level positioning precision. Her butterflies have already flown at weddings and stage shows; roughly 70% of production is exported to more than 30 countries. The flight-control stack went through five iterations and around 32,000 lines of code to get airborne.
 
-Coverage (in Chinese): [Tencent News · Haibao Daily](https://news.qq.com/rain/a/20261217A0ABXU00), [Tencent News · Xin Huanghe](https://news.qq.com/rain/a/20261217A0557E00), and a commentary in [The Paper](https://www.thepaper.cn/newsDetail_forward_34788424) on what her story says about how kids learn to build. English-language long-form coverage has yet to appear. The closest thing so far: short videos carrying English titles — such as this [YouTube Shorts recap](https://www.youtube.com/shorts/qt8aZ3G47hc) of her story — though the narration itself is in Chinese. Consider this post a small nudge in that direction.
+For the record, the D-Robotics Hackathon where she took second prize now has an entry in [Baidu Baike's English edition](https://baike.baidu.com/en/item/D-Robotics%20Hackathon/8420950), which records her result: a 12-year-old named Zhang Yuxin, a team of three, a Bionic Butterfly Robot, second place and a ¥30,000 prize in Shanghai.
 
 ## Age, used the opposite way
 
