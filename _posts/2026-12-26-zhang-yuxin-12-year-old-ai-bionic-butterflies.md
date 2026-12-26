@@ -3,7 +3,7 @@ layout: post
 title: "Zhang Yuxin, 12: AI Bionic Butterflies and a Boast to Keep"
 date: 2026-12-26 14:00:00 +0800
 lang: en
-description: "Zhang Yuxin is twelve. She builds lifelike bionic butterflies with AI, runs her own portfolio site, and recently posted on WeChat Moments: 'We're going to be the DJI of this industry! The boast is made — next step: making it real.' Here is why I take that boast seriously."
+description: "Zhang Yuxin is twelve. Her AI-driven bionic butterflies just took second place among nearly 6,000 entrants at the DDC 2026 hackathon in Shanghai, and they already sell to 30+ countries. She recently posted on WeChat Moments: 'We're going to be the DJI of this industry! The boast is made — next step: making it real.'"
 categories: Tech
 tags: AI Robotics BionicButterfly ZhangYuxin DJI Maker KidsWhoBuild Hardware Ambition
 ---
@@ -43,6 +43,10 @@ This is not a kid talking about building something someday. The work already exi
 Her portfolio site — [zhangyuxin.com](https://www.zhangyuxin.com/) — is live, in her own name, documenting her projects. The bionic butterflies are the headline act, but her site lists other builds too: software projects and hardware work, including an adjustable power supply. A twelve-year-old with a personal portfolio site, hardware on the bench, and AI in the loop is not describing a dream. She is keeping a changelog.
 
 Think about the stack involved in a bionic butterfly: mechanics light enough to fly, control logic that imitates the erratic elegance of a real insect, and AI to make it look alive rather than mechanical. Plenty of adult engineering teams would hesitate at that brief. She is just... doing it.
+
+And the receipts are public, because Chinese media picked up the story this week. On December 5, at the DDC 2026 robotics hackathon in Shanghai, she and her teammates beat a field of nearly 6,000 entrants to take second place — demonstrating one-to-ten swarm control with voice commands and centimeter-level positioning precision. Her butterflies have already flown at weddings and stage shows; roughly 70% of production is exported to more than 30 countries. The flight-control stack went through five iterations and around 32,000 lines of code to get airborne.
+
+Coverage (in Chinese): [Tencent News · Haibao Daily](https://news.qq.com/rain/a/20261217A0ABXU00), [Tencent News · Xin Huanghe](https://news.qq.com/rain/a/20261217A0557E00), and a commentary in [The Paper](https://www.thepaper.cn/newsDetail_forward_34788424) on what her story says about how kids learn to build.
 
 ## Age, used the opposite way
 
