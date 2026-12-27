@@ -36,7 +36,7 @@
   <p class="cv-links"><a href="/assets/resume-guangming-wang-2026-12-20.pdf">⬇ Download PDF (one page)</a></p>
 
   <h2>Summary</h2>
-  <p>Independent full-stack developer based in China, working async-friendly. I design, build, deploy and operate products entirely on my own — from database schema and API to frontend, SEO and production monitoring. I favor small, complete things: dependencies that can be skipped get skipped, and data that doesn't need collecting doesn't get collected.</p>
+  <p>Independent full-stack developer based in China, working async-friendly. I design, build, deploy and operate products entirely on my own — edge serverless on Cloudflare (Workers, Pages, D1 at the edge), from API design and database schema to frontend, SEO and production monitoring. I favor small, complete things: dependencies that can be skipped get skipped, and data that doesn't need collecting doesn't get collected.</p>
 
   <h2>Project</h2>
   <p class="cv-proj-title">MingList <span class="cv-proj-meta">— Founder &amp; sole developer · <a href="https://minglist.top">minglist.top</a> · ongoing</span></p>
@@ -44,7 +44,7 @@
   <ul>
     <li><strong>Product:</strong> Browsing and replying require no account; posting takes a single Google sign-in. No fees, no ads, no selling data — privacy is the product, not a feature.</li>
     <li><strong>Privacy engineering:</strong> Real email addresses are never exposed. Buyer–seller contact runs through one-time relay addresses, so neither side ever sees the other's real inbox.</li>
-    <li><strong>Architecture:</strong> Fully serverless on Cloudflare — Pages + Workers at the edge with D1 (SQLite at the edge) as the database; no servers to maintain. Multi-layer caching (versioned immutable assets, edge cache purge, worker shell caching) keeps pages fast worldwide.</li>
+    <li><strong>Architecture:</strong> Fully serverless on Cloudflare — Pages + Workers at the edge with D1 (SQLite at the edge) as the database; no servers to maintain. Multi-layer caching (versioned immutable assets, on-demand edge cache purge, worker shell caching with TTL) keeps pages fast worldwide with controlled invalidation.</li>
     <li><strong>Quality:</strong> ~1,000-assertion end-to-end test suite gates every release, alongside a headless-render check; a page watchdog catches boot failures in production.</li>
     <li><strong>Growth:</strong> Crawler prerendering, structured data, and ongoing Google Search Console monitoring for a multi-country programmatic city × category page layout.</li>
   </ul>
