@@ -1,7 +1,8 @@
 ---
 layout: page
 title: Resume
-description: Guangming Wang 真简历（含 PDF 下载）+ 一份行为艺术彩蛋（纯属虚构，博君一笑）
+seo_title: Guangming Wang — Full-Stack Developer · Resume
+description: Resume of Guangming Wang, indie full-stack developer & founder of MingList (minglist.top). Cloudflare Workers/D1 at the edge, privacy-first engineering. PDF download.
 theme: red
 ---
 
