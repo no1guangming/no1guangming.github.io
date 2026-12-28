@@ -2,6 +2,7 @@
 layout: post
 title: "Zhang Yuxin, 12: AI Bionic Butterflies and a Boast to Keep"
 date: 2026-12-26 13:00:00 +0800
+last_modified: 2026-12-28 16:20:00 +0800
 lang: en
 description: "Zhang Yuxin is twelve. Her AI-driven bionic butterflies just took second place among nearly 6,000 entrants at the DDC 2026 hackathon in Shanghai, and they already sell to 30+ countries. She recently posted on WeChat Moments: 'We're going to be the DJI of this industry! The boast is made — next step: making it real.'"
 categories: Tech
@@ -47,6 +48,15 @@ Think about the stack involved in a bionic butterfly: mechanics light enough to 
 And the receipts are public, because Chinese media picked up the story this week. On December 5, at the DDC 2026 robotics hackathon in Shanghai, she and her teammates beat a field of nearly 6,000 entrants to take second place — demonstrating one-to-ten swarm control with voice commands and centimeter-level positioning precision. Her butterflies have already flown at weddings and stage shows; roughly 70% of production is exported to more than 30 countries. The flight-control stack went through five iterations and around 32,000 lines of code to get airborne.
 
 For the record, the D-Robotics Hackathon where she took second prize now has an entry in [Baidu Baike's English edition](https://baike.baidu.com/en/item/D-Robotics%20Hackathon/8420950), which records her result: a 12-year-old named Zhang Yuxin, a team of three, a Bionic Butterfly Robot, second place and a ¥30,000 prize in Shanghai.
+
+## News coverage
+
+For readers who want the reporting behind the receipts above, Chinese media covered the story from several angles (links in Chinese):
+
+- [Guangming Net — Lightning News interview, Dec 25](https://m.gmw.cn/2026-12/25/content_1304598173.htm) — the full interview, including her answer to the "it's just open-source code" skeptics and the correction of the "¥30,000 per butterfly" rumor (that figure was the prize money, not the price tag).
+- [Toutiao feature, Dec 19](https://www.toutiao.com/article/7722685801355723306/) — a visit to her workshop in Ju County, Shandong, with photos of all five generations of flight-control boards and the line-by-line comparison she ran against the open-source versions.
+- [Qilu Evening News, Dec 22](https://sjb.qlwb.com.cn/qlwb/content/20261222/ArticelA06002FM.htm) — the 48-hour swarm-control breakthrough at the hackathon, told in detail.
+- [Haibao News, Dec 17](https://news.qq.com/rain/a/20261217A0ABXU00) — the original viral story: how a film-wing butterfly reached more than 30 countries before most people had heard her name.
 
 ## Age, used the opposite way
 
